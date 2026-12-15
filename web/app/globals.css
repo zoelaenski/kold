@@ -63,3 +63,13 @@ a{color:var(--ice)}a:hover{color:var(--ink)}
 @media(max-width:900px){.g3,.g2,.hg{grid-template-columns:1fr}.h1{font-size:44px}.hg{margin-top:48px}}
 @media(max-width:700px){.page{padding:0 20px}.dl{display:none!important}.ml{display:block!important}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important}}
+.hd{display:block;margin:0 -48px;padding:0 48px;background:rgba(10,22,40,.82);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px)}
+.hd-in{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+@media(max-width:700px){.hd{margin:0 -20px;padding:0 20px}}
+.sc{animation:none!important;opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.sc.vis{opacity:1;transform:none}
+.sc.vis.glass{transition:opacity .8s ease,transform .3s,border-color .3s}
+.sc.vis.glass:hover{transform:translateY(-4px)}
+@media(prefers-reduced-motion:reduce){.sc{opacity:1!important;transform:none!important}}
+.sc{opacity:1;transform:none}
+.reveal-on .sc:not(.vis){opacity:0;transform:translateY(28px)}

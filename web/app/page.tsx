@@ -17,8 +17,8 @@ export default function Landing() {
   return (
     <div className="page">
       <Waves />
+      <Header />
       <div className="wrap">
-        <Header />
         <section className="hero">
           <span className="chip r">Escrow on Gno.land</span>
           <h1 className="h1 r">
@@ -29,7 +29,7 @@ export default function Landing() {
               <p className="lead">
                 Lock the reward on-chain. Builders submit their work. Approve it and the payment releases in the same transaction.
               </p>
-              <Link className="btn p" href="/app">Launch app</Link>{" "}
+              <Link className="btn p" href="/poster">I am posting a bounty</Link>{" "}<Link className="btn s" href="/builder">I am a builder</Link>{" "}
               <a className="btn s" href="https://github.com/zoelaenski/kold" target="_blank" rel="noreferrer">View on GitHub</a>
             </div>
             <div className="glass demo r3">

@@ -78,8 +78,8 @@ export default function Board() {
   return (
     <div className="page">
       <Waves />
+      <Header />
       <div className="wrap">
-        <Header />
         <section className="sec">
           <div className="row">
             <h1 className="r">Bounty board</h1>
