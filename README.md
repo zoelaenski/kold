@@ -56,7 +56,24 @@ The tests cover the happy path, poster-only permissions, no payout before approv
 
 ## Roadmap
 
-- Front end for posting bounties and approving work from the browser
+- Separate dashboards for posters and builders
 - Community quests with points and GRC721 badges, built on the same escrow package
 
 Built for the Gnome Tavern hackathon on Gno.land.
+
+## Front end (Next.js)
+
+The `web/` folder is a Next.js app with a Frost Glass design. It reads bounties from the chain and signs transactions with the Adena wallet.
+
+- `/` is the landing page
+- `/app` is the bounty board: connect a wallet, post a bounty, submit work, approve or reject a submission, or cancel and refund
+
+Run it locally:
+
+    cd web
+    npm install
+    npm run dev
+
+Then open http://localhost:3000. Install the Adena wallet, switch it to the Onyx testnet (RPC `https://rpc.onyx.testnets.gno.land`, chain ID `onyx-1`), and fund it from https://faucet.gno.land.
+
+Reads go through the realm's `Render` function over the node's RPC. Writes (`PostBounty`, `SubmitWork`, `Approve`, `RejectSubmission`, `Cancel`) are signed by Adena.
